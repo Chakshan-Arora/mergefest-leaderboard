@@ -1,0 +1,1773 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-28T13:10:00.000Z",
+  "event": {
+    "start": "2026-12-14T18:30:00.000Z",
+    "end": "2027-01-15T18:29:59.000Z"
+  },
+  "tiers": {
+    "easy": {
+      "points": 15
+    },
+    "medium": {
+      "points": 30
+    },
+    "hard": {
+      "points": 60
+    }
+  },
+  "contributors": [
+    {
+      "handle": "zoya_u",
+      "year": 1,
+      "points": 180,
+      "solved": {
+        "easy": 2,
+        "medium": 1,
+        "hard": 2
+      },
+      "lastPointsAt": "2026-12-28T08:26:00.000Z"
+    },
+    {
+      "handle": "tara_2y",
+      "year": 2,
+      "points": 150,
+      "solved": {
+        "easy": 0,
+        "medium": 1,
+        "hard": 2
+      },
+      "lastPointsAt": "2026-12-24T23:26:00.000Z"
+    },
+    {
+      "handle": "tushar_g2",
+      "year": 2,
+      "points": 150,
+      "solved": {
+        "easy": 0,
+        "medium": 3,
+        "hard": 1
+      },
+      "lastPointsAt": "2026-12-26T12:39:00.000Z"
+    },
+    {
+      "handle": "pooja_s",
+      "year": 1,
+      "points": 120,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 2
+      },
+      "lastPointsAt": "2026-12-25T18:40:00.000Z"
+    },
+    {
+      "handle": "farhan_m2",
+      "year": 2,
+      "points": 120,
+      "solved": {
+        "easy": 0,
+        "medium": 2,
+        "hard": 1
+      },
+      "lastPointsAt": "2026-12-28T01:28:00.000Z"
+    },
+    {
+      "handle": "ishita_p",
+      "year": 1,
+      "points": 90,
+      "solved": {
+        "easy": 4,
+        "medium": 1,
+        "hard": 0
+      },
+      "lastPointsAt": "2026-12-24T18:30:00.000Z"
+    },
+    {
+      "handle": "aarav_s",
+      "year": 1,
+      "points": 90,
+      "solved": {
+        "easy": 0,
+        "medium": 1,
+        "hard": 1
+      },
+      "lastPointsAt": "2026-12-26T14:51:00.000Z"
+    },
+    {
+      "handle": "kavya_w",
+      "year": 1,
+      "points": 90,
+      "solved": {
+        "easy": 0,
+        "medium": 3,
+        "hard": 0
+      },
+      "lastPointsAt": "2026-12-28T11:29:00.000Z"
+    },
+    {
+      "handle": "harsh_q",
+      "year": 1,
+      "points": 75,
+      "solved": {
+        "easy": 3,
+        "medium": 1,
+        "hard": 0
+      },
+      "lastPointsAt": "2026-12-24T18:40:00.000Z"
+    },
+    {
+      "handle": "vihaan_r",
+      "year": 1,
+      "points": 75,
+      "solved": {
+        "easy": 1,
+        "medium": 2,
+        "hard": 0
+      },
+      "lastPointsAt": "2026-12-26T08:13:00.000Z"
+    },
+    {
+      "handle": "arjun_n",
+      "year": 1,
+      "points": 75,
+      "solved": {
+        "easy": 3,
+        "medium": 1,
+        "hard": 0
+      },
+      "lastPointsAt": "2026-12-28T10:21:00.000Z"
+    },
+    {
+      "handle": "aditi_s2",
+      "year": 2,
+      "points": 60,
+      "solved": {
+        "easy": 0,
+        "medium": 2,
+        "hard": 0
+      },
+      "lastPointsAt": "2026-12-18T03:14:00.000Z"
+    },
+    {
+      "handle": "meera_j",
+      "year": 1,
+      "points": 60,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 1
+      },
+      "lastPointsAt": "2026-12-18T10:03:00.000Z"
+    },
+    {
+      "handle": "dhruv_t",
+      "year": 1,
+      "points": 60,
+      "solved": {
+        "easy": 2,
+        "medium": 1,
+        "hard": 0
+      },
+      "lastPointsAt": "2026-12-25T13:17:00.000Z"
+    },
+    {
+      "handle": "priya_z",
+      "year": 1,
+      "points": 60,
+      "solved": {
+        "easy": 4,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": "2026-12-26T12:15:00.000Z"
+    },
+    {
+      "handle": "rahul_p2",
+      "year": 2,
+      "points": 40,
+      "solved": {
+        "easy": 0,
+        "medium": 1,
+        "hard": 0
+      },
+      "lastPointsAt": "2026-12-27T13:06:00.000Z"
+    },
+    {
+      "handle": "neel_x",
+      "year": 1,
+      "points": 30,
+      "solved": {
+        "easy": 0,
+        "medium": 1,
+        "hard": 0
+      },
+      "lastPointsAt": "2026-12-16T08:31:00.000Z"
+    },
+    {
+      "handle": "varun_k2",
+      "year": 2,
+      "points": 30,
+      "solved": {
+        "easy": 0,
+        "medium": 1,
+        "hard": 0
+      },
+      "lastPointsAt": "2026-12-17T01:14:00.000Z"
+    },
+    {
+      "handle": "jiya_h2",
+      "year": 2,
+      "points": 30,
+      "solved": {
+        "easy": 0,
+        "medium": 1,
+        "hard": 0
+      },
+      "lastPointsAt": "2026-12-25T06:30:00.000Z"
+    },
+    {
+      "handle": "lakshmi_r2",
+      "year": 2,
+      "points": 30,
+      "solved": {
+        "easy": 0,
+        "medium": 1,
+        "hard": 0
+      },
+      "lastPointsAt": "2026-12-27T11:10:00.000Z"
+    },
+    {
+      "handle": "om_e",
+      "year": 1,
+      "points": 30,
+      "solved": {
+        "easy": 0,
+        "medium": 1,
+        "hard": 0
+      },
+      "lastPointsAt": "2026-12-27T16:35:00.000Z"
+    },
+    {
+      "handle": "rohan_b",
+      "year": 1,
+      "points": 15,
+      "solved": {
+        "easy": 1,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": "2026-12-15T13:57:00.000Z"
+    },
+    {
+      "handle": "ananya_m",
+      "year": 1,
+      "points": 15,
+      "solved": {
+        "easy": 1,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": "2026-12-17T04:58:00.000Z"
+    },
+    {
+      "handle": "diya_f",
+      "year": 1,
+      "points": 15,
+      "solved": {
+        "easy": 1,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": "2026-12-21T05:01:00.000Z"
+    },
+    {
+      "handle": "nisha_a",
+      "year": 1,
+      "points": 15,
+      "solved": {
+        "easy": 1,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": "2026-12-25T17:05:00.000Z"
+    },
+    {
+      "handle": "kabir_dev",
+      "year": 1,
+      "points": 15,
+      "solved": {
+        "easy": 1,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": "2026-12-25T23:44:00.000Z"
+    },
+    {
+      "handle": "yash_v",
+      "year": 1,
+      "points": 15,
+      "solved": {
+        "easy": 1,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": "2026-12-27T12:19:00.000Z"
+    },
+    {
+      "handle": "aditya_l",
+      "year": 1,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    },
+    {
+      "handle": "esha_v2",
+      "year": 2,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    },
+    {
+      "handle": "gauri_t2",
+      "year": 2,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    },
+    {
+      "handle": "karan_h",
+      "year": 1,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    },
+    {
+      "handle": "kunal_d2",
+      "year": 2,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    },
+    {
+      "handle": "manav_o",
+      "year": 1,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    },
+    {
+      "handle": "maya_c2",
+      "year": 2,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    },
+    {
+      "handle": "nikhil_b2",
+      "year": 2,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    },
+    {
+      "handle": "riya_k",
+      "year": 1,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    },
+    {
+      "handle": "saanvi_g",
+      "year": 1,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    },
+    {
+      "handle": "sid_2y",
+      "year": 2,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    },
+    {
+      "handle": "sneha_d",
+      "year": 1,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    },
+    {
+      "handle": "tanvi_c",
+      "year": 1,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    }
+  ],
+  "issues": [
+    {
+      "repo": "demo-calendar",
+      "number": 1,
+      "title": "Add a week view",
+      "tier": "hard",
+      "state": "closed",
+      "claimedBy": "tara_2y",
+      "url": "https://example.com/demo-calendar/issues/1"
+    },
+    {
+      "repo": "demo-calendar",
+      "number": 2,
+      "title": "Show a loading state",
+      "tier": "medium",
+      "state": "closed",
+      "claimedBy": "rahul_p2",
+      "url": "https://example.com/demo-calendar/issues/2"
+    },
+    {
+      "repo": "demo-calendar",
+      "number": 3,
+      "title": "Remember the last selected filter",
+      "tier": "easy",
+      "state": "closed",
+      "claimedBy": "ananya_m",
+      "url": "https://example.com/demo-calendar/issues/3"
+    },
+    {
+      "repo": "demo-calendar",
+      "number": 4,
+      "title": "Add unit tests for date helpers",
+      "tier": "easy",
+      "state": "closed",
+      "claimedBy": "dhruv_t",
+      "url": "https://example.com/demo-calendar/issues/4"
+    },
+    {
+      "repo": "demo-calendar",
+      "number": 5,
+      "title": "Remember the last selected filter",
+      "tier": "easy",
+      "state": "closed",
+      "claimedBy": "dhruv_t",
+      "url": "https://example.com/demo-calendar/issues/5"
+    },
+    {
+      "repo": "demo-calendar",
+      "number": 6,
+      "title": "Show a loading state",
+      "tier": "medium",
+      "state": "closed",
+      "claimedBy": "dhruv_t",
+      "url": "https://example.com/demo-calendar/issues/6"
+    },
+    {
+      "repo": "demo-calendar",
+      "number": 7,
+      "title": "Show a loading state",
+      "tier": "medium",
+      "state": "closed",
+      "claimedBy": "farhan_m2",
+      "url": "https://example.com/demo-calendar/issues/7"
+    },
+    {
+      "repo": "demo-calendar",
+      "number": 8,
+      "title": "Fix overlapping labels on small screens",
+      "tier": "easy",
+      "state": "closed",
+      "claimedBy": "harsh_q",
+      "url": "https://example.com/demo-calendar/issues/8"
+    },
+    {
+      "repo": "demo-calendar",
+      "number": 9,
+      "title": "Keyboard shortcuts for navigation",
+      "tier": "medium",
+      "state": "closed",
+      "claimedBy": "tushar_g2",
+      "url": "https://example.com/demo-calendar/issues/9"
+    },
+    {
+      "repo": "demo-calendar",
+      "number": 10,
+      "title": "Show a loading state",
+      "tier": "medium",
+      "state": "closed",
+      "claimedBy": "tushar_g2",
+      "url": "https://example.com/demo-calendar/issues/10"
+    },
+    {
+      "repo": "demo-calendar",
+      "number": 11,
+      "title": "Add a week view",
+      "tier": "hard",
+      "state": "closed",
+      "claimedBy": "meera_j",
+      "url": "https://example.com/demo-calendar/issues/11"
+    },
+    {
+      "repo": "demo-calendar",
+      "number": 12,
+      "title": "Keyboard shortcuts for navigation",
+      "tier": "easy",
+      "state": "closed",
+      "claimedBy": "priya_z",
+      "url": "https://example.com/demo-calendar/issues/12"
+    },
+    {
+      "repo": "demo-calendar",
+      "number": 13,
+      "title": "Keyboard shortcuts for navigation",
+      "tier": "easy",
+      "state": "closed",
+      "claimedBy": "priya_z",
+      "url": "https://example.com/demo-calendar/issues/13"
+    },
+    {
+      "repo": "demo-calendar",
+      "number": 14,
+      "title": "Add a week view",
+      "tier": "medium",
+      "state": "closed",
+      "claimedBy": "lakshmi_r2",
+      "url": "https://example.com/demo-calendar/issues/14"
+    },
+    {
+      "repo": "demo-calendar",
+      "number": 15,
+      "title": "Add unit tests for date helpers",
+      "tier": "easy",
+      "state": "closed",
+      "claimedBy": "arjun_n",
+      "url": "https://example.com/demo-calendar/issues/15"
+    },
+    {
+      "repo": "demo-calendar",
+      "number": 16,
+      "title": "Add a week view",
+      "tier": "easy",
+      "state": "closed",
+      "claimedBy": "arjun_n",
+      "url": "https://example.com/demo-calendar/issues/16"
+    },
+    {
+      "repo": "demo-calendar",
+      "number": 17,
+      "title": "Add a 404 page",
+      "tier": "medium",
+      "state": "closed",
+      "claimedBy": "zoya_u",
+      "url": "https://example.com/demo-calendar/issues/17"
+    },
+    {
+      "repo": "demo-calendar",
+      "number": 18,
+      "title": "Make the legend collapsible",
+      "tier": "easy",
+      "state": "closed",
+      "claimedBy": "zoya_u",
+      "url": "https://example.com/demo-calendar/issues/18"
+    },
+    {
+      "repo": "demo-calendar",
+      "number": 19,
+      "title": "Fix overlapping labels on small screens",
+      "tier": "easy",
+      "state": "closed",
+      "claimedBy": "ishita_p",
+      "url": "https://example.com/demo-calendar/issues/19"
+    },
+    {
+      "repo": "demo-calendar",
+      "number": 20,
+      "title": "Export as image",
+      "tier": "easy",
+      "state": "closed",
+      "claimedBy": "ishita_p",
+      "url": "https://example.com/demo-calendar/issues/20"
+    },
+    {
+      "repo": "demo-calendar",
+      "number": 21,
+      "title": "Dark mode colours",
+      "tier": "medium",
+      "state": "closed",
+      "claimedBy": "ishita_p",
+      "url": "https://example.com/demo-calendar/issues/21"
+    },
+    {
+      "repo": "demo-calendar",
+      "number": 22,
+      "title": "Show a loading state",
+      "tier": "easy",
+      "state": "closed",
+      "claimedBy": "ishita_p",
+      "url": "https://example.com/demo-calendar/issues/22"
+    },
+    {
+      "repo": "demo-calendar",
+      "number": 23,
+      "title": "Lazy-load images below the fold",
+      "tier": "hard",
+      "state": "open",
+      "claimedBy": "esha_v2",
+      "url": "https://example.com/demo-calendar/issues/23"
+    },
+    {
+      "repo": "demo-calendar",
+      "number": 24,
+      "title": "Export as image",
+      "tier": "easy",
+      "state": "open",
+      "claimedBy": null,
+      "url": "https://example.com/demo-calendar/issues/24"
+    },
+    {
+      "repo": "demo-calendar",
+      "number": 25,
+      "title": "Remember the last selected filter",
+      "tier": "medium",
+      "state": "open",
+      "claimedBy": "gauri_t2",
+      "url": "https://example.com/demo-calendar/issues/25"
+    },
+    {
+      "repo": "demo-calendar",
+      "number": 26,
+      "title": "Add a week view",
+      "tier": "medium",
+      "state": "open",
+      "claimedBy": "kunal_d2",
+      "url": "https://example.com/demo-calendar/issues/26"
+    },
+    {
+      "repo": "demo-calendar",
+      "number": 27,
+      "title": "Add a week view",
+      "tier": "medium",
+      "state": "open",
+      "claimedBy": "sid_2y",
+      "url": "https://example.com/demo-calendar/issues/27"
+    },
+    {
+      "repo": "demo-calendar",
+      "number": 28,
+      "title": "Handle empty data gracefully",
+      "tier": "easy",
+      "state": "open",
+      "claimedBy": null,
+      "url": "https://example.com/demo-calendar/issues/28"
+    },
+    {
+      "repo": "demo-game",
+      "number": 1,
+      "title": "Dark mode colours",
+      "tier": "easy",
+      "state": "closed",
+      "claimedBy": "yash_v",
+      "url": "https://example.com/demo-game/issues/1"
+    },
+    {
+      "repo": "demo-game",
+      "number": 2,
+      "title": "Add a week view",
+      "tier": "easy",
+      "state": "closed",
+      "claimedBy": "nisha_a",
+      "url": "https://example.com/demo-game/issues/2"
+    },
+    {
+      "repo": "demo-game",
+      "number": 3,
+      "title": "Add unit tests for date helpers",
+      "tier": "hard",
+      "state": "closed",
+      "claimedBy": "tara_2y",
+      "url": "https://example.com/demo-game/issues/3"
+    },
+    {
+      "repo": "demo-game",
+      "number": 4,
+      "title": "Add unit tests for date helpers",
+      "tier": "medium",
+      "state": "closed",
+      "claimedBy": "tara_2y",
+      "url": "https://example.com/demo-game/issues/4"
+    },
+    {
+      "repo": "demo-game",
+      "number": 5,
+      "title": "Make the legend collapsible",
+      "tier": "hard",
+      "state": "closed",
+      "claimedBy": "farhan_m2",
+      "url": "https://example.com/demo-game/issues/5"
+    },
+    {
+      "repo": "demo-game",
+      "number": 6,
+      "title": "Add a 404 page",
+      "tier": "easy",
+      "state": "closed",
+      "claimedBy": "kabir_dev",
+      "url": "https://example.com/demo-game/issues/6"
+    },
+    {
+      "repo": "demo-game",
+      "number": 7,
+      "title": "Add a week view",
+      "tier": "easy",
+      "state": "closed",
+      "claimedBy": "rohan_b",
+      "url": "https://example.com/demo-game/issues/7"
+    },
+    {
+      "repo": "demo-game",
+      "number": 8,
+      "title": "Lazy-load images below the fold",
+      "tier": "medium",
+      "state": "closed",
+      "claimedBy": "harsh_q",
+      "url": "https://example.com/demo-game/issues/8"
+    },
+    {
+      "repo": "demo-game",
+      "number": 9,
+      "title": "Lazy-load images below the fold",
+      "tier": "medium",
+      "state": "closed",
+      "claimedBy": "tushar_g2",
+      "url": "https://example.com/demo-game/issues/9"
+    },
+    {
+      "repo": "demo-game",
+      "number": 10,
+      "title": "Lazy-load images below the fold",
+      "tier": "easy",
+      "state": "closed",
+      "claimedBy": "priya_z",
+      "url": "https://example.com/demo-game/issues/10"
+    },
+    {
+      "repo": "demo-game",
+      "number": 11,
+      "title": "Add a week view",
+      "tier": "medium",
+      "state": "closed",
+      "claimedBy": "neel_x",
+      "url": "https://example.com/demo-game/issues/11"
+    },
+    {
+      "repo": "demo-game",
+      "number": 12,
+      "title": "Dark mode colours",
+      "tier": "hard",
+      "state": "closed",
+      "claimedBy": "aarav_s",
+      "url": "https://example.com/demo-game/issues/12"
+    },
+    {
+      "repo": "demo-game",
+      "number": 13,
+      "title": "Export as image",
+      "tier": "medium",
+      "state": "closed",
+      "claimedBy": "aarav_s",
+      "url": "https://example.com/demo-game/issues/13"
+    },
+    {
+      "repo": "demo-game",
+      "number": 14,
+      "title": "Fix overlapping labels on small screens",
+      "tier": "medium",
+      "state": "closed",
+      "claimedBy": "kavya_w",
+      "url": "https://example.com/demo-game/issues/14"
+    },
+    {
+      "repo": "demo-game",
+      "number": 15,
+      "title": "Lazy-load images below the fold",
+      "tier": "medium",
+      "state": "closed",
+      "claimedBy": "kavya_w",
+      "url": "https://example.com/demo-game/issues/15"
+    },
+    {
+      "repo": "demo-game",
+      "number": 16,
+      "title": "Add a search box to the sidebar",
+      "tier": "medium",
+      "state": "closed",
+      "claimedBy": "varun_k2",
+      "url": "https://example.com/demo-game/issues/16"
+    },
+    {
+      "repo": "demo-game",
+      "number": 17,
+      "title": "Make the legend collapsible",
+      "tier": "medium",
+      "state": "closed",
+      "claimedBy": "vihaan_r",
+      "url": "https://example.com/demo-game/issues/17"
+    },
+    {
+      "repo": "demo-game",
+      "number": 18,
+      "title": "Export as image",
+      "tier": "hard",
+      "state": "closed",
+      "claimedBy": "pooja_s",
+      "url": "https://example.com/demo-game/issues/18"
+    },
+    {
+      "repo": "demo-game",
+      "number": 19,
+      "title": "Fix overlapping labels on small screens",
+      "tier": "medium",
+      "state": "closed",
+      "claimedBy": "aditi_s2",
+      "url": "https://example.com/demo-game/issues/19"
+    },
+    {
+      "repo": "demo-game",
+      "number": 20,
+      "title": "Add a week view",
+      "tier": "hard",
+      "state": "open",
+      "claimedBy": null,
+      "url": "https://example.com/demo-game/issues/20"
+    },
+    {
+      "repo": "demo-game",
+      "number": 21,
+      "title": "Dark mode colours",
+      "tier": "medium",
+      "state": "open",
+      "claimedBy": "sid_2y",
+      "url": "https://example.com/demo-game/issues/21"
+    },
+    {
+      "repo": "demo-game",
+      "number": 22,
+      "title": "Export as image",
+      "tier": "hard",
+      "state": "open",
+      "claimedBy": null,
+      "url": "https://example.com/demo-game/issues/22"
+    },
+    {
+      "repo": "demo-game",
+      "number": 23,
+      "title": "Dark mode colours",
+      "tier": "medium",
+      "state": "open",
+      "claimedBy": null,
+      "url": "https://example.com/demo-game/issues/23"
+    },
+    {
+      "repo": "demo-game",
+      "number": 24,
+      "title": "Make the legend collapsible",
+      "tier": "medium",
+      "state": "open",
+      "claimedBy": null,
+      "url": "https://example.com/demo-game/issues/24"
+    },
+    {
+      "repo": "demo-game",
+      "number": 25,
+      "title": "Add a week view",
+      "tier": "medium",
+      "state": "open",
+      "claimedBy": "priya_z",
+      "url": "https://example.com/demo-game/issues/25"
+    },
+    {
+      "repo": "demo-map",
+      "number": 1,
+      "title": "Export as image",
+      "tier": "medium",
+      "state": "closed",
+      "claimedBy": "farhan_m2",
+      "url": "https://example.com/demo-map/issues/1"
+    },
+    {
+      "repo": "demo-map",
+      "number": 2,
+      "title": "Show a loading state",
+      "tier": "easy",
+      "state": "closed",
+      "claimedBy": "harsh_q",
+      "url": "https://example.com/demo-map/issues/2"
+    },
+    {
+      "repo": "demo-map",
+      "number": 3,
+      "title": "Improve contrast of muted text",
+      "tier": "easy",
+      "state": "closed",
+      "claimedBy": "harsh_q",
+      "url": "https://example.com/demo-map/issues/3"
+    },
+    {
+      "repo": "demo-map",
+      "number": 4,
+      "title": "Export as image",
+      "tier": "hard",
+      "state": "closed",
+      "claimedBy": "tushar_g2",
+      "url": "https://example.com/demo-map/issues/4"
+    },
+    {
+      "repo": "demo-map",
+      "number": 5,
+      "title": "Keyboard shortcuts for navigation",
+      "tier": "easy",
+      "state": "closed",
+      "claimedBy": "priya_z",
+      "url": "https://example.com/demo-map/issues/5"
+    },
+    {
+      "repo": "demo-map",
+      "number": 6,
+      "title": "Add unit tests for date helpers",
+      "tier": "easy",
+      "state": "closed",
+      "claimedBy": "arjun_n",
+      "url": "https://example.com/demo-map/issues/6"
+    },
+    {
+      "repo": "demo-map",
+      "number": 7,
+      "title": "Add a 404 page",
+      "tier": "medium",
+      "state": "closed",
+      "claimedBy": "arjun_n",
+      "url": "https://example.com/demo-map/issues/7"
+    },
+    {
+      "repo": "demo-map",
+      "number": 8,
+      "title": "Make the legend collapsible",
+      "tier": "easy",
+      "state": "closed",
+      "claimedBy": "zoya_u",
+      "url": "https://example.com/demo-map/issues/8"
+    },
+    {
+      "repo": "demo-map",
+      "number": 9,
+      "title": "Add a 404 page",
+      "tier": "hard",
+      "state": "closed",
+      "claimedBy": "zoya_u",
+      "url": "https://example.com/demo-map/issues/9"
+    },
+    {
+      "repo": "demo-map",
+      "number": 10,
+      "title": "Show a loading state",
+      "tier": "hard",
+      "state": "closed",
+      "claimedBy": "zoya_u",
+      "url": "https://example.com/demo-map/issues/10"
+    },
+    {
+      "repo": "demo-map",
+      "number": 11,
+      "title": "Dark mode colours",
+      "tier": "medium",
+      "state": "closed",
+      "claimedBy": "kavya_w",
+      "url": "https://example.com/demo-map/issues/11"
+    },
+    {
+      "repo": "demo-map",
+      "number": 12,
+      "title": "Improve contrast of muted text",
+      "tier": "easy",
+      "state": "closed",
+      "claimedBy": "vihaan_r",
+      "url": "https://example.com/demo-map/issues/12"
+    },
+    {
+      "repo": "demo-map",
+      "number": 13,
+      "title": "Export as image",
+      "tier": "medium",
+      "state": "closed",
+      "claimedBy": "vihaan_r",
+      "url": "https://example.com/demo-map/issues/13"
+    },
+    {
+      "repo": "demo-map",
+      "number": 14,
+      "title": "Keyboard shortcuts for navigation",
+      "tier": "easy",
+      "state": "closed",
+      "claimedBy": "diya_f",
+      "url": "https://example.com/demo-map/issues/14"
+    },
+    {
+      "repo": "demo-map",
+      "number": 15,
+      "title": "Make the legend collapsible",
+      "tier": "medium",
+      "state": "closed",
+      "claimedBy": "om_e",
+      "url": "https://example.com/demo-map/issues/15"
+    },
+    {
+      "repo": "demo-map",
+      "number": 16,
+      "title": "Add a week view",
+      "tier": "hard",
+      "state": "closed",
+      "claimedBy": "pooja_s",
+      "url": "https://example.com/demo-map/issues/16"
+    },
+    {
+      "repo": "demo-map",
+      "number": 17,
+      "title": "Keyboard shortcuts for navigation",
+      "tier": "medium",
+      "state": "closed",
+      "claimedBy": "jiya_h2",
+      "url": "https://example.com/demo-map/issues/17"
+    },
+    {
+      "repo": "demo-map",
+      "number": 18,
+      "title": "Lazy-load images below the fold",
+      "tier": "easy",
+      "state": "closed",
+      "claimedBy": "ishita_p",
+      "url": "https://example.com/demo-map/issues/18"
+    },
+    {
+      "repo": "demo-map",
+      "number": 19,
+      "title": "Improve contrast of muted text",
+      "tier": "medium",
+      "state": "closed",
+      "claimedBy": "aditi_s2",
+      "url": "https://example.com/demo-map/issues/19"
+    },
+    {
+      "repo": "demo-map",
+      "number": 20,
+      "title": "Export as image",
+      "tier": "medium",
+      "state": "open",
+      "claimedBy": null,
+      "url": "https://example.com/demo-map/issues/20"
+    },
+    {
+      "repo": "demo-map",
+      "number": 21,
+      "title": "Lazy-load images below the fold",
+      "tier": "medium",
+      "state": "open",
+      "claimedBy": null,
+      "url": "https://example.com/demo-map/issues/21"
+    },
+    {
+      "repo": "demo-map",
+      "number": 22,
+      "title": "Fix overlapping labels on small screens",
+      "tier": "medium",
+      "state": "open",
+      "claimedBy": "sid_2y",
+      "url": "https://example.com/demo-map/issues/22"
+    },
+    {
+      "repo": "demo-map",
+      "number": 23,
+      "title": "Animate the score counter",
+      "tier": "medium",
+      "state": "open",
+      "claimedBy": null,
+      "url": "https://example.com/demo-map/issues/23"
+    },
+    {
+      "repo": "demo-map",
+      "number": 24,
+      "title": "Make the legend collapsible",
+      "tier": "hard",
+      "state": "open",
+      "claimedBy": null,
+      "url": "https://example.com/demo-map/issues/24"
+    },
+    {
+      "repo": "demo-map",
+      "number": 25,
+      "title": "Fix overlapping labels on small screens",
+      "tier": "medium",
+      "state": "open",
+      "claimedBy": "maya_c2",
+      "url": "https://example.com/demo-map/issues/25"
+    }
+  ],
+  "events": [
+    {
+      "type": "merged",
+      "handle": "kavya_w",
+      "points": 30,
+      "at": "2026-12-15T04:05:00.000Z",
+      "repo": "demo-game",
+      "issue": 14,
+      "pr": 142,
+      "tier": "medium"
+    },
+    {
+      "type": "merged",
+      "handle": "rohan_b",
+      "points": 15,
+      "at": "2026-12-15T13:57:00.000Z",
+      "repo": "demo-game",
+      "issue": 7,
+      "pr": 114,
+      "tier": "easy"
+    },
+    {
+      "type": "merged",
+      "handle": "aarav_s",
+      "points": 30,
+      "at": "2026-12-15T18:51:00.000Z",
+      "repo": "demo-game",
+      "issue": 13,
+      "pr": 140,
+      "tier": "medium"
+    },
+    {
+      "type": "merged",
+      "handle": "harsh_q",
+      "points": 15,
+      "at": "2026-12-15T21:32:00.000Z",
+      "repo": "demo-calendar",
+      "issue": 8,
+      "pr": 116,
+      "tier": "easy"
+    },
+    {
+      "type": "merged",
+      "handle": "neel_x",
+      "points": 30,
+      "at": "2026-12-16T08:31:00.000Z",
+      "repo": "demo-game",
+      "issue": 11,
+      "pr": 129,
+      "tier": "medium"
+    },
+    {
+      "type": "merged",
+      "handle": "zoya_u",
+      "points": 15,
+      "at": "2026-12-16T09:02:00.000Z",
+      "repo": "demo-calendar",
+      "issue": 18,
+      "pr": 137,
+      "tier": "easy"
+    },
+    {
+      "type": "merged",
+      "handle": "harsh_q",
+      "points": 15,
+      "at": "2026-12-16T14:27:00.000Z",
+      "repo": "demo-map",
+      "issue": 2,
+      "pr": 115,
+      "tier": "easy"
+    },
+    {
+      "type": "merged",
+      "handle": "tushar_g2",
+      "points": 30,
+      "at": "2026-12-16T15:33:00.000Z",
+      "repo": "demo-game",
+      "issue": 9,
+      "pr": 122,
+      "tier": "medium"
+    },
+    {
+      "type": "merged",
+      "handle": "aditi_s2",
+      "points": 30,
+      "at": "2026-12-16T16:03:00.000Z",
+      "repo": "demo-map",
+      "issue": 19,
+      "pr": 159,
+      "tier": "medium"
+    },
+    {
+      "type": "merged",
+      "handle": "varun_k2",
+      "points": 30,
+      "at": "2026-12-17T01:14:00.000Z",
+      "repo": "demo-game",
+      "issue": 16,
+      "pr": 144,
+      "tier": "medium"
+    },
+    {
+      "type": "merged",
+      "handle": "ananya_m",
+      "points": 15,
+      "at": "2026-12-17T04:58:00.000Z",
+      "repo": "demo-calendar",
+      "issue": 3,
+      "pr": 106,
+      "tier": "easy"
+    },
+    {
+      "type": "merged",
+      "handle": "kavya_w",
+      "points": 30,
+      "at": "2026-12-17T07:12:00.000Z",
+      "repo": "demo-map",
+      "issue": 11,
+      "pr": 141,
+      "tier": "medium"
+    },
+    {
+      "type": "merged",
+      "handle": "dhruv_t",
+      "points": 15,
+      "at": "2026-12-17T08:04:00.000Z",
+      "repo": "demo-calendar",
+      "issue": 5,
+      "pr": 108,
+      "tier": "easy"
+    },
+    {
+      "type": "merged",
+      "handle": "priya_z",
+      "points": 15,
+      "at": "2026-12-17T09:53:00.000Z",
+      "repo": "demo-calendar",
+      "issue": 13,
+      "pr": 127,
+      "tier": "easy"
+    },
+    {
+      "type": "merged",
+      "handle": "priya_z",
+      "points": 15,
+      "at": "2026-12-17T10:15:00.000Z",
+      "repo": "demo-game",
+      "issue": 10,
+      "pr": 126,
+      "tier": "easy"
+    },
+    {
+      "type": "merged",
+      "handle": "aditi_s2",
+      "points": 30,
+      "at": "2026-12-18T03:14:00.000Z",
+      "repo": "demo-game",
+      "issue": 19,
+      "pr": 158,
+      "tier": "medium"
+    },
+    {
+      "type": "merged",
+      "handle": "meera_j",
+      "points": 60,
+      "at": "2026-12-18T10:03:00.000Z",
+      "repo": "demo-calendar",
+      "issue": 11,
+      "pr": 123,
+      "tier": "hard"
+    },
+    {
+      "type": "merged",
+      "handle": "vihaan_r",
+      "points": 15,
+      "at": "2026-12-19T11:18:00.000Z",
+      "repo": "demo-map",
+      "issue": 12,
+      "pr": 145,
+      "tier": "easy"
+    },
+    {
+      "type": "merged",
+      "handle": "ishita_p",
+      "points": 15,
+      "at": "2026-12-19T13:53:00.000Z",
+      "repo": "demo-calendar",
+      "issue": 20,
+      "pr": 154,
+      "tier": "easy"
+    },
+    {
+      "type": "merged",
+      "handle": "arjun_n",
+      "points": 15,
+      "at": "2026-12-19T14:08:00.000Z",
+      "repo": "demo-map",
+      "issue": 6,
+      "pr": 132,
+      "tier": "easy"
+    },
+    {
+      "type": "merged",
+      "handle": "arjun_n",
+      "points": 15,
+      "at": "2026-12-19T19:56:00.000Z",
+      "repo": "demo-calendar",
+      "issue": 15,
+      "pr": 130,
+      "tier": "easy"
+    },
+    {
+      "type": "merged",
+      "handle": "ishita_p",
+      "points": 30,
+      "at": "2026-12-20T17:48:00.000Z",
+      "repo": "demo-calendar",
+      "issue": 21,
+      "pr": 155,
+      "tier": "medium"
+    },
+    {
+      "type": "merged",
+      "handle": "tara_2y",
+      "points": 60,
+      "at": "2026-12-20T20:19:00.000Z",
+      "repo": "demo-calendar",
+      "issue": 1,
+      "pr": 103,
+      "tier": "hard"
+    },
+    {
+      "type": "merged",
+      "handle": "vihaan_r",
+      "points": 30,
+      "at": "2026-12-21T02:10:00.000Z",
+      "repo": "demo-map",
+      "issue": 13,
+      "pr": 146,
+      "tier": "medium"
+    },
+    {
+      "type": "merged",
+      "handle": "zoya_u",
+      "points": 30,
+      "at": "2026-12-21T02:27:00.000Z",
+      "repo": "demo-calendar",
+      "issue": 17,
+      "pr": 136,
+      "tier": "medium"
+    },
+    {
+      "type": "merged",
+      "handle": "diya_f",
+      "points": 15,
+      "at": "2026-12-21T05:01:00.000Z",
+      "repo": "demo-map",
+      "issue": 14,
+      "pr": 148,
+      "tier": "easy"
+    },
+    {
+      "type": "merged",
+      "handle": "zoya_u",
+      "points": 15,
+      "at": "2026-12-21T09:50:00.000Z",
+      "repo": "demo-map",
+      "issue": 8,
+      "pr": 134,
+      "tier": "easy"
+    },
+    {
+      "type": "merged",
+      "handle": "ishita_p",
+      "points": 15,
+      "at": "2026-12-21T10:28:00.000Z",
+      "repo": "demo-calendar",
+      "issue": 19,
+      "pr": 153,
+      "tier": "easy"
+    },
+    {
+      "type": "merged",
+      "handle": "dhruv_t",
+      "points": 30,
+      "at": "2026-12-21T10:29:00.000Z",
+      "repo": "demo-calendar",
+      "issue": 6,
+      "pr": 109,
+      "tier": "medium"
+    },
+    {
+      "type": "merged",
+      "handle": "priya_z",
+      "points": 15,
+      "at": "2026-12-21T13:02:00.000Z",
+      "repo": "demo-calendar",
+      "issue": 12,
+      "pr": 124,
+      "tier": "easy"
+    },
+    {
+      "type": "merged",
+      "handle": "zoya_u",
+      "points": 60,
+      "at": "2026-12-21T21:28:00.000Z",
+      "repo": "demo-map",
+      "issue": 10,
+      "pr": 138,
+      "tier": "hard"
+    },
+    {
+      "type": "adjustment",
+      "handle": "rahul_p2",
+      "points": 10,
+      "at": "2026-12-22T06:30:00.000Z"
+    },
+    {
+      "type": "merged",
+      "handle": "tushar_g2",
+      "points": 60,
+      "at": "2026-12-22T08:14:00.000Z",
+      "repo": "demo-map",
+      "issue": 4,
+      "pr": 121,
+      "tier": "hard"
+    },
+    {
+      "type": "merged",
+      "handle": "harsh_q",
+      "points": 15,
+      "at": "2026-12-22T11:09:00.000Z",
+      "repo": "demo-map",
+      "issue": 3,
+      "pr": 118,
+      "tier": "easy"
+    },
+    {
+      "type": "merged",
+      "handle": "pooja_s",
+      "points": 60,
+      "at": "2026-12-23T03:24:00.000Z",
+      "repo": "demo-game",
+      "issue": 18,
+      "pr": 150,
+      "tier": "hard"
+    },
+    {
+      "type": "merged",
+      "handle": "ishita_p",
+      "points": 15,
+      "at": "2026-12-23T04:01:00.000Z",
+      "repo": "demo-calendar",
+      "issue": 22,
+      "pr": 156,
+      "tier": "easy"
+    },
+    {
+      "type": "merged",
+      "handle": "farhan_m2",
+      "points": 30,
+      "at": "2026-12-24T00:31:00.000Z",
+      "repo": "demo-map",
+      "issue": 1,
+      "pr": 111,
+      "tier": "medium"
+    },
+    {
+      "type": "merged",
+      "handle": "ishita_p",
+      "points": 15,
+      "at": "2026-12-24T18:30:00.000Z",
+      "repo": "demo-map",
+      "issue": 18,
+      "pr": 157,
+      "tier": "easy"
+    },
+    {
+      "type": "merged",
+      "handle": "harsh_q",
+      "points": 30,
+      "at": "2026-12-24T18:40:00.000Z",
+      "repo": "demo-game",
+      "issue": 8,
+      "pr": 117,
+      "tier": "medium"
+    },
+    {
+      "type": "merged",
+      "handle": "tara_2y",
+      "points": 30,
+      "at": "2026-12-24T21:16:00.000Z",
+      "repo": "demo-game",
+      "issue": 4,
+      "pr": 104,
+      "tier": "medium"
+    },
+    {
+      "type": "merged",
+      "handle": "tara_2y",
+      "points": 60,
+      "at": "2026-12-24T23:26:00.000Z",
+      "repo": "demo-game",
+      "issue": 3,
+      "pr": 102,
+      "tier": "hard"
+    },
+    {
+      "type": "merged",
+      "handle": "farhan_m2",
+      "points": 60,
+      "at": "2026-12-25T01:45:00.000Z",
+      "repo": "demo-game",
+      "issue": 5,
+      "pr": 110,
+      "tier": "hard"
+    },
+    {
+      "type": "merged",
+      "handle": "tushar_g2",
+      "points": 30,
+      "at": "2026-12-25T03:36:00.000Z",
+      "repo": "demo-calendar",
+      "issue": 9,
+      "pr": 119,
+      "tier": "medium"
+    },
+    {
+      "type": "merged",
+      "handle": "jiya_h2",
+      "points": 30,
+      "at": "2026-12-25T06:30:00.000Z",
+      "repo": "demo-map",
+      "issue": 17,
+      "pr": 152,
+      "tier": "medium"
+    },
+    {
+      "type": "merged",
+      "handle": "dhruv_t",
+      "points": 15,
+      "at": "2026-12-25T13:17:00.000Z",
+      "repo": "demo-calendar",
+      "issue": 4,
+      "pr": 107,
+      "tier": "easy"
+    },
+    {
+      "type": "merged",
+      "handle": "nisha_a",
+      "points": 15,
+      "at": "2026-12-25T17:05:00.000Z",
+      "repo": "demo-game",
+      "issue": 2,
+      "pr": 101,
+      "tier": "easy"
+    },
+    {
+      "type": "merged",
+      "handle": "pooja_s",
+      "points": 60,
+      "at": "2026-12-25T18:40:00.000Z",
+      "repo": "demo-map",
+      "issue": 16,
+      "pr": 151,
+      "tier": "hard"
+    },
+    {
+      "type": "merged",
+      "handle": "kabir_dev",
+      "points": 15,
+      "at": "2026-12-25T23:44:00.000Z",
+      "repo": "demo-game",
+      "issue": 6,
+      "pr": 113,
+      "tier": "easy"
+    },
+    {
+      "type": "merged",
+      "handle": "vihaan_r",
+      "points": 30,
+      "at": "2026-12-26T08:13:00.000Z",
+      "repo": "demo-game",
+      "issue": 17,
+      "pr": 147,
+      "tier": "medium"
+    },
+    {
+      "type": "merged",
+      "handle": "priya_z",
+      "points": 15,
+      "at": "2026-12-26T12:15:00.000Z",
+      "repo": "demo-map",
+      "issue": 5,
+      "pr": 125,
+      "tier": "easy"
+    },
+    {
+      "type": "merged",
+      "handle": "tushar_g2",
+      "points": 30,
+      "at": "2026-12-26T12:39:00.000Z",
+      "repo": "demo-calendar",
+      "issue": 10,
+      "pr": 120,
+      "tier": "medium"
+    },
+    {
+      "type": "merged",
+      "handle": "aarav_s",
+      "points": 60,
+      "at": "2026-12-26T14:51:00.000Z",
+      "repo": "demo-game",
+      "issue": 12,
+      "pr": 139,
+      "tier": "hard"
+    },
+    {
+      "type": "merged",
+      "handle": "lakshmi_r2",
+      "points": 30,
+      "at": "2026-12-27T11:10:00.000Z",
+      "repo": "demo-calendar",
+      "issue": 14,
+      "pr": 128,
+      "tier": "medium"
+    },
+    {
+      "type": "merged",
+      "handle": "yash_v",
+      "points": 15,
+      "at": "2026-12-27T12:19:00.000Z",
+      "repo": "demo-game",
+      "issue": 1,
+      "pr": 100,
+      "tier": "easy"
+    },
+    {
+      "type": "merged",
+      "handle": "rahul_p2",
+      "points": 30,
+      "at": "2026-12-27T13:06:00.000Z",
+      "repo": "demo-calendar",
+      "issue": 2,
+      "pr": 105,
+      "tier": "medium"
+    },
+    {
+      "type": "merged",
+      "handle": "arjun_n",
+      "points": 15,
+      "at": "2026-12-27T14:34:00.000Z",
+      "repo": "demo-calendar",
+      "issue": 16,
+      "pr": 131,
+      "tier": "easy"
+    },
+    {
+      "type": "merged",
+      "handle": "om_e",
+      "points": 30,
+      "at": "2026-12-27T16:35:00.000Z",
+      "repo": "demo-map",
+      "issue": 15,
+      "pr": 149,
+      "tier": "medium"
+    },
+    {
+      "type": "merged",
+      "handle": "farhan_m2",
+      "points": 30,
+      "at": "2026-12-28T01:28:00.000Z",
+      "repo": "demo-calendar",
+      "issue": 7,
+      "pr": 112,
+      "tier": "medium"
+    },
+    {
+      "type": "merged",
+      "handle": "zoya_u",
+      "points": 60,
+      "at": "2026-12-28T08:26:00.000Z",
+      "repo": "demo-map",
+      "issue": 9,
+      "pr": 135,
+      "tier": "hard"
+    },
+    {
+      "type": "merged",
+      "handle": "arjun_n",
+      "points": 30,
+      "at": "2026-12-28T10:21:00.000Z",
+      "repo": "demo-map",
+      "issue": 7,
+      "pr": 133,
+      "tier": "medium"
+    },
+    {
+      "type": "merged",
+      "handle": "kavya_w",
+      "points": 30,
+      "at": "2026-12-28T11:29:00.000Z",
+      "repo": "demo-game",
+      "issue": 15,
+      "pr": 143,
+      "tier": "medium"
+    }
+  ]
+}

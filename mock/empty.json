@@ -1,0 +1,572 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-15T04:10:00.000Z",
+  "event": {
+    "start": "2026-12-14T18:30:00.000Z",
+    "end": "2027-01-15T18:29:59.000Z"
+  },
+  "tiers": {
+    "easy": {
+      "points": 15
+    },
+    "medium": {
+      "points": 30
+    },
+    "hard": {
+      "points": 60
+    }
+  },
+  "contributors": [
+    {
+      "handle": "aarav_s",
+      "year": 1,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    },
+    {
+      "handle": "aditi_s2",
+      "year": 2,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    },
+    {
+      "handle": "aditya_l",
+      "year": 1,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    },
+    {
+      "handle": "ananya_m",
+      "year": 1,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    },
+    {
+      "handle": "arjun_n",
+      "year": 1,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    },
+    {
+      "handle": "dhruv_t",
+      "year": 1,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    },
+    {
+      "handle": "diya_f",
+      "year": 1,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    },
+    {
+      "handle": "esha_v2",
+      "year": 2,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    },
+    {
+      "handle": "farhan_m2",
+      "year": 2,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    },
+    {
+      "handle": "gauri_t2",
+      "year": 2,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    },
+    {
+      "handle": "harsh_q",
+      "year": 1,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    },
+    {
+      "handle": "ishita_p",
+      "year": 1,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    },
+    {
+      "handle": "jiya_h2",
+      "year": 2,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    },
+    {
+      "handle": "kabir_dev",
+      "year": 1,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    },
+    {
+      "handle": "karan_h",
+      "year": 1,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    },
+    {
+      "handle": "kavya_w",
+      "year": 1,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    },
+    {
+      "handle": "kunal_d2",
+      "year": 2,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    },
+    {
+      "handle": "lakshmi_r2",
+      "year": 2,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    },
+    {
+      "handle": "manav_o",
+      "year": 1,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    },
+    {
+      "handle": "maya_c2",
+      "year": 2,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    },
+    {
+      "handle": "meera_j",
+      "year": 1,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    },
+    {
+      "handle": "neel_x",
+      "year": 1,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    },
+    {
+      "handle": "nikhil_b2",
+      "year": 2,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    },
+    {
+      "handle": "nisha_a",
+      "year": 1,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    },
+    {
+      "handle": "om_e",
+      "year": 1,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    },
+    {
+      "handle": "pooja_s",
+      "year": 1,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    },
+    {
+      "handle": "priya_z",
+      "year": 1,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    },
+    {
+      "handle": "rahul_p2",
+      "year": 2,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    },
+    {
+      "handle": "riya_k",
+      "year": 1,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    },
+    {
+      "handle": "rohan_b",
+      "year": 1,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    },
+    {
+      "handle": "saanvi_g",
+      "year": 1,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    },
+    {
+      "handle": "sid_2y",
+      "year": 2,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    },
+    {
+      "handle": "sneha_d",
+      "year": 1,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    },
+    {
+      "handle": "tanvi_c",
+      "year": 1,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    },
+    {
+      "handle": "tara_2y",
+      "year": 2,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    },
+    {
+      "handle": "tushar_g2",
+      "year": 2,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    },
+    {
+      "handle": "varun_k2",
+      "year": 2,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    },
+    {
+      "handle": "vihaan_r",
+      "year": 1,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    },
+    {
+      "handle": "yash_v",
+      "year": 1,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    },
+    {
+      "handle": "zoya_u",
+      "year": 1,
+      "points": 0,
+      "solved": {
+        "easy": 0,
+        "medium": 0,
+        "hard": 0
+      },
+      "lastPointsAt": null
+    }
+  ],
+  "issues": [
+    {
+      "repo": "demo-calendar",
+      "number": 1,
+      "title": "Add a week view",
+      "tier": "hard",
+      "state": "open",
+      "claimedBy": null,
+      "url": "https://example.com/demo-calendar/issues/1"
+    },
+    {
+      "repo": "demo-calendar",
+      "number": 2,
+      "title": "Show a loading state",
+      "tier": "medium",
+      "state": "open",
+      "claimedBy": null,
+      "url": "https://example.com/demo-calendar/issues/2"
+    },
+    {
+      "repo": "demo-calendar",
+      "number": 3,
+      "title": "Remember the last selected filter",
+      "tier": "easy",
+      "state": "open",
+      "claimedBy": null,
+      "url": "https://example.com/demo-calendar/issues/3"
+    },
+    {
+      "repo": "demo-calendar",
+      "number": 4,
+      "title": "Add unit tests for date helpers",
+      "tier": "easy",
+      "state": "open",
+      "claimedBy": null,
+      "url": "https://example.com/demo-calendar/issues/4"
+    },
+    {
+      "repo": "demo-calendar",
+      "number": 5,
+      "title": "Remember the last selected filter",
+      "tier": "easy",
+      "state": "open",
+      "claimedBy": null,
+      "url": "https://example.com/demo-calendar/issues/5"
+    },
+    {
+      "repo": "demo-calendar",
+      "number": 6,
+      "title": "Show a loading state",
+      "tier": "medium",
+      "state": "open",
+      "claimedBy": null,
+      "url": "https://example.com/demo-calendar/issues/6"
+    },
+    {
+      "repo": "demo-calendar",
+      "number": 7,
+      "title": "Show a loading state",
+      "tier": "medium",
+      "state": "open",
+      "claimedBy": null,
+      "url": "https://example.com/demo-calendar/issues/7"
+    },
+    {
+      "repo": "demo-calendar",
+      "number": 8,
+      "title": "Fix overlapping labels on small screens",
+      "tier": "easy",
+      "state": "open",
+      "claimedBy": null,
+      "url": "https://example.com/demo-calendar/issues/8"
+    },
+    {
+      "repo": "demo-calendar",
+      "number": 9,
+      "title": "Keyboard shortcuts for navigation",
+      "tier": "medium",
+      "state": "open",
+      "claimedBy": null,
+      "url": "https://example.com/demo-calendar/issues/9"
+    },
+    {
+      "repo": "demo-calendar",
+      "number": 10,
+      "title": "Show a loading state",
+      "tier": "medium",
+      "state": "open",
+      "claimedBy": null,
+      "url": "https://example.com/demo-calendar/issues/10"
+    },
+    {
+      "repo": "demo-calendar",
+      "number": 11,
+      "title": "Add a week view",
+      "tier": "hard",
+      "state": "open",
+      "claimedBy": null,
+      "url": "https://example.com/demo-calendar/issues/11"
+    },
+    {
+      "repo": "demo-calendar",
+      "number": 12,
+      "title": "Keyboard shortcuts for navigation",
+      "tier": "easy",
+      "state": "open",
+      "claimedBy": null,
+      "url": "https://example.com/demo-calendar/issues/12"
+    }
+  ],
+  "events": []
+}
