@@ -1,6 +1,6 @@
 export const config = {
   // The only hosts that load real standings. Everywhere else (your machine,
-  // PR previews) the page uses the files in mock/.
+  // the published copy of main) the page uses the files in mock/.
   liveHosts: [],
   snapshotUrl: "/snapshot.json",
   finalUrl: "/final.json",
