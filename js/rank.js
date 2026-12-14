@@ -25,5 +25,7 @@ export function rankBoard(contributors, board) {
     .filter((c) => board !== "first" || c.year === 1)
     .sort(compare);
 
-  return people.map((c, i) => ({ ...c, rank: i + 1 })).filter((c) => c.points > 0);
+  // Everyone who registered is listed. People still on 0 come last, in handle order, without a
+  // rank, so a 0-point tie doesn't look like a placing.
+  return people.map((c, i) => ({ ...c, rank: c.points > 0 ? i + 1 : null }));
 }

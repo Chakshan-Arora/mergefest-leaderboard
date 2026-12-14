@@ -66,7 +66,7 @@ function row(c) {
     ? `<span class="avatar"></span><span>${handle}</span>`
     : `<img src="${profile}.png?size=64" alt="" loading="lazy"><a href="${profile}">${handle}</a>`;
   return `<tr class="${c.rank === 1 ? "top" : ""}">
-    <td class="num rank">${c.rank}</td>
+    <td class="num rank">${c.rank ?? "–"}</td>
     <td><div class="who">${who}</div></td>
     <td class="num year">${c.year === 1 ? "1st" : "2nd"}</td>
     <td class="num">${c.solved.easy}</td>
@@ -100,7 +100,7 @@ function render() {
 
   const rows = rankBoard(snapshot.contributors, board);
   if (!rows.length) {
-    showMessage("No points yet. The first merged pull request takes the top spot.");
+    showMessage("No one on this board yet.");
     return;
   }
   message.hidden = true;
