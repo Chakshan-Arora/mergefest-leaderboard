@@ -2,11 +2,13 @@ import { config } from "./config.js";
 import { loadStandings, phaseAt, pickSource } from "./data.js";
 import { rankBoard } from "./rank.js";
 import { formatUpdated } from "./time.js";
+import { sprintTotals } from "./totals.js";
 
 const $ = (id) => document.getElementById(id);
 const status = $("status");
 const countdown = $("countdown");
 const clock = $("clock");
+const totals = $("totals");
 const tabs = $("tabs");
 const tableWrap = $("tableWrap");
 const rowsEl = $("rows");
@@ -79,6 +81,7 @@ function renderStatus(p) {
 function render() {
   const p = phase();
   countdown.hidden = p !== "before";
+  totals.hidden = p === "before" || !snapshot;
   tabs.hidden = p === "before";
 
   if (p === "before") {
@@ -94,6 +97,11 @@ function render() {
   }
 
   renderStatus(p);
+
+  const stats = sprintTotals(snapshot);
+  totals.querySelectorAll("[data-total]").forEach((el) => {
+    el.textContent = stats[el.dataset.total].toLocaleString("en-IN");
+  });
 
   const rows = rankBoard(snapshot.contributors, board);
   if (!rows.length) {
