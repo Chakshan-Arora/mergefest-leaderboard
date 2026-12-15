@@ -1,8 +1,7 @@
 import { config } from "./config.js";
 import { loadStandings, phaseAt, pickSource } from "./data.js";
-import { rankBoard } from "./rank.js";
-import { formatUpdated } from "./time.js";
 import { filterByHandle, rankBoard } from "./rank.js";
+import { formatUpdated } from "./time.js";
 import { sprintTotals } from "./totals.js";
 
 const $ = (id) => document.getElementById(id);
