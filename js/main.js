@@ -1,12 +1,14 @@
 import { config } from "./config.js";
 import { isStale, loadStandings, phaseAt, pickSource } from "./data.js";
 import { rankBoard } from "./rank.js";
+import { sprintTotals } from "./totals.js";
 
 const $ = (id) => document.getElementById(id);
 const status = $("status");
 const staleWarning = $("staleWarning");
 const countdown = $("countdown");
 const clock = $("clock");
+const totals = $("totals");
 const tabs = $("tabs");
 const tableWrap = $("tableWrap");
 const rowsEl = $("rows");
@@ -80,6 +82,7 @@ function row(c) {
 function render() {
   const p = phase();
   countdown.hidden = p !== "before";
+  totals.hidden = p === "before" || !snapshot;
   tabs.hidden = p === "before";
 
   if (p === "before") {
@@ -101,6 +104,11 @@ function render() {
   if (error) text += " Showing the last copy we loaded.";
   status.textContent = text;
   staleWarning.hidden = !isStale(snapshot.generatedAt, p);
+
+  const stats = sprintTotals(snapshot);
+  totals.querySelectorAll("[data-total]").forEach((el) => {
+    el.textContent = stats[el.dataset.total].toLocaleString("en-IN");
+  });
 
   const rows = rankBoard(snapshot.contributors, board);
   if (!rows.length) {
