@@ -1,7 +1,5 @@
 import { config } from "./config.js";
 import { isStale, loadStandings, phaseAt, pickSource } from "./data.js";
-import { rankBoard } from "./rank.js";
-import { loadStandings, phaseAt, pickSource } from "./data.js";
 import { filterByHandle, rankBoard } from "./rank.js";
 import { sprintTotals } from "./totals.js";
 
