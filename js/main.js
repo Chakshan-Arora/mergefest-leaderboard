@@ -1,9 +1,10 @@
 import { config } from "./config.js";
-import { loadStandings, phaseAt, pickSource } from "./data.js";
+import { isStale, loadStandings, phaseAt, pickSource } from "./data.js";
 import { rankBoard } from "./rank.js";
 
 const $ = (id) => document.getElementById(id);
 const status = $("status");
+const staleWarning = $("staleWarning");
 const countdown = $("countdown");
 const clock = $("clock");
 const tabs = $("tabs");
@@ -83,12 +84,14 @@ function render() {
 
   if (p === "before") {
     status.textContent = "Goes live when the sprint starts on 15 December.";
+    staleWarning.hidden = true;
     tableWrap.hidden = true;
     message.hidden = true;
     return;
   }
   if (!snapshot) {
     status.textContent = error || "Loading the latest standings…";
+    staleWarning.hidden = true;
     showMessage(error ? "Couldn't load the standings." : "Loading…");
     return;
   }
@@ -97,6 +100,7 @@ function render() {
   if (snapshot.generatedAt) text += ` Updated ${formatTime(snapshot.generatedAt)}.`;
   if (error) text += " Showing the last copy we loaded.";
   status.textContent = text;
+  staleWarning.hidden = !isStale(snapshot.generatedAt, p);
 
   const rows = rankBoard(snapshot.contributors, board);
   if (!rows.length) {
@@ -141,6 +145,9 @@ setInterval(() => {
     refresh();
   }
 }, 1000);
+setInterval(() => {
+  if (snapshot) staleWarning.hidden = !isStale(snapshot.generatedAt, phase());
+}, 60_000);
 setInterval(() => {
   if (phase() === "live" && !source.mock) refresh();
 }, config.refreshMs);
