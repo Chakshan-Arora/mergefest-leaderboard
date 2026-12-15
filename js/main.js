@@ -1,6 +1,7 @@
 import { config } from "./config.js";
 import { loadStandings, phaseAt, pickSource } from "./data.js";
 import { rankBoard } from "./rank.js";
+import { formatUpdated } from "./time.js";
 
 const $ = (id) => document.getElementById(id);
 const status = $("status");
@@ -28,15 +29,6 @@ function phase() {
 function escape(value) {
   const map = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" };
   return String(value).replace(/[&<>"']/g, (c) => map[c]);
-}
-
-function formatTime(iso) {
-  return new Date(iso).toLocaleString("en-IN", {
-    day: "numeric",
-    month: "short",
-    hour: "numeric",
-    minute: "2-digit",
-  });
 }
 
 function drawClock() {
@@ -76,6 +68,14 @@ function row(c) {
   </tr>`;
 }
 
+function renderStatus(p) {
+  let text = p === "over" ? "Final standings." : "Live.";
+  const updated = snapshot?.generatedAt ? formatUpdated(snapshot.generatedAt) : "";
+  if (updated) text += ` ${updated}.`;
+  if (error) text += " Showing the last copy we loaded.";
+  status.textContent = text;
+}
+
 function render() {
   const p = phase();
   countdown.hidden = p !== "before";
@@ -93,10 +93,7 @@ function render() {
     return;
   }
 
-  let text = p === "over" ? "Final standings." : "Live.";
-  if (snapshot.generatedAt) text += ` Updated ${formatTime(snapshot.generatedAt)}.`;
-  if (error) text += " Showing the last copy we loaded.";
-  status.textContent = text;
+  renderStatus(p);
 
   const rows = rankBoard(snapshot.contributors, board);
   if (!rows.length) {
@@ -141,6 +138,9 @@ setInterval(() => {
     refresh();
   }
 }, 1000);
+setInterval(() => {
+  if (snapshot && phase() !== "before") renderStatus(phase());
+}, 60_000);
 setInterval(() => {
   if (phase() === "live" && !source.mock) refresh();
 }, config.refreshMs);
